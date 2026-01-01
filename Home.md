@@ -1,0 +1,2 @@
+Welcome to the Project-MES wiki!
+In here will be all the information about the hierarchy, script relations, and general info about most things that will be in the project in order to be able to not get messed up in the technicality when the project becomes bigger and more complex.
